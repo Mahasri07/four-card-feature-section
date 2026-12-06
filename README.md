@@ -1,9 +1,11 @@
-# Frontend Mentor - Four card feature section
+# **Four Card Feature Section**
+
+A responsive four-card feature section built with HTML5 and CSS3 as part of a Frontend Mentor challenge.
 
 ![Design preview for the Four card feature section coding challenge](./design/desktop-preview.jpg)
 
-**Four Card Feature Section**
-A responsive four-card feature section built with HTML5 and CSS3 as part of a Frontend Mentor challenge.
+
+
 
 **About the Project**
 This project recreates a feature section containing four cards. The layout adapts to different screen sizes so the content remains clear and readable on both desktop and mobile devices.
@@ -40,5 +42,5 @@ This project uses plain HTML and CSS, so no package installation or build step i
 - 
 **Acknowledgements**
 - Design challenge provided by Frontend Mentor.
-  
+ # 
 Created as part of my frontend development practice.
