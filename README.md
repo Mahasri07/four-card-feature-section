@@ -39,7 +39,7 @@ This project uses plain HTML and CSS, so no package installation or build step i
 **Links**
 - Live Site: https://github.com/Mahasri07/four-card-feature-section.git
 - Frontend Mentor Challenge: https://www.frontendmentor.io/challenges/four-card-feature-section-weK1eFYK
-- 
+
 **Acknowledgements**
 - Design challenge provided by Frontend Mentor.
  # 
