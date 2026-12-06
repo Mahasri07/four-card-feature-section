@@ -1,0 +1,122 @@
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+
+body {
+   background-color: whitesmoke;
+   font-family: "Poppins", sans-serif;
+   min-height: 100vh;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+}
+
+#main-container {
+   display: flex;
+   align-items: center;
+   gap: 30px;
+   width: 100%;
+   max-width: 1110px;
+   margin: 20px auto;
+   
+}
+.col{
+   flex: 1;
+   min-width:0;
+}
+.card {
+   background-color: hsl(0, 0%, 100%);
+   padding: 20px;
+   border-radius: 10px;
+   box-shadow: -1px 16px 20px -7px rgba(105, 112, 119, 0.75);
+   -webkit-box-shadow: -1px 16px 20px -7px rgba(105, 112, 119, 0.75);
+   -moz-box-shadow: -1px 16px 20px -7px rgba(105, 112, 119, 0.75);
+   width: 100%;
+   min-height: 231px;
+   display: flex;/*added flex to make the images at correct position*/
+   flex-direction: column;
+}
+
+
+.col-2 {
+   display: grid;
+   grid-template-rows: 1fr 1fr;
+   gap: 30px;
+}
+
+.heading1 {
+   font-weight: 200;
+   text-align: center;
+   color: hsl(234, 12%, 34%);
+}
+
+.heading2 {
+   text-align: center;
+   color:hsl(234, 12%, 34%) ;
+}
+
+.sub-heading {
+   max-width: 523px;
+   text-align: center;
+   padding-bottom: 20px;
+   font-size: 15px;
+   color: hsl(212, 6%, 44%);
+}
+
+.card-1 {
+   border-top: 4px solid hsl(180, 62%, 55%)
+}
+
+.card-2 {
+   border-top: 4px solid hsl(0, 78%, 62%)
+}
+
+.card-3 {
+   border-top: 4px solid hsl(34, 97%, 64%)
+}
+
+.card-4 {
+   border-top: 4px solid hsl(212, 86%, 64%)
+}
+
+.image{
+   display: flex;
+   justify-content: flex-end;
+   margin-top: auto;
+   padding-top: 30px;
+   padding-bottom: 10px;
+}
+
+.image img{
+   width: 64px;
+   height: 64px;
+}
+
+.card p{
+   font-size: 15px;
+   color: hsl(212, 6%, 44%);
+   font-weight: 200;
+}
+
+.card h3{
+   color: hsl(234, 12%, 34%);
+   font-weight: 600;
+}
+
+@media screen and (max-width:500px) {
+   #main-container{
+      display: grid;
+      justify-content: center;
+      grid-template-columns: 1fr;
+      
+   }
+   body{
+      padding: 30px;
+   }
+   .sub-heading{
+      max-width: 322px;
+   }
+}
